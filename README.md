@@ -1,4 +1,4 @@
-# Deep Learning Specialization – Coursera
+# Deep Learning Specialization 
 
 ## 📚 Overview
 This repository contains my completed assignments and solutions for the Deep Learning Specialization offered by Coursera and taught by Andrew Ng.
@@ -70,9 +70,9 @@ Deep-Learning-Specialization/
 │   ├── Week1/
 │   └── ...
 │
-├── Course4-Convolutional-Neural-Networks/
+├── Convolutional-Neural-Networks/
 │
-└── Course5-Sequence-Models/
+└── Sequence-Models/
 
 ```
 
