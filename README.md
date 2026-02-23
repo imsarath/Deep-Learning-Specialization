@@ -1,7 +1,7 @@
 # Deep Learning Specialization 
 
 ## 📚 Overview
-This repository contains my completed assignments and solutions for the Deep Learning Specialization offered by Coursera and taught by Andrew Ng.
+This repository contains my completed assignment projects and solutions for the Deep Learning Specialization on Coursera, taught by Andrew Ng.
 The specialization is a 5-course series designed to provide a strong foundation in deep learning concepts and practical applications using Python and TensorFlow.
 
 ## ✅ Specialization Details
